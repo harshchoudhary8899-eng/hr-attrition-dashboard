@@ -24,3 +24,11 @@ Kaplan-Meier retention curve and a Cox model, using years since hire. Absences m
 
 ## Views
 The selector shows all leavers, resignations only, or dismissals only. The results table above is for all leavers.
+
+## Screenshots
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/d12f99d4-18f8-4e4e-8a52-1ee486e0e362" />
+
+<img width="1917" height="1017" alt="image" src="https://github.com/user-attachments/assets/e0e50326-cbc9-4877-9e07-baa992e3d277" />
+<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/2a2cf6d9-49c8-4a30-8bda-a044cfe78a66" />
+
+
